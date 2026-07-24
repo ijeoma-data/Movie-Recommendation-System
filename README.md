@@ -1,6 +1,14 @@
-# 🎬 Movie Recommendation System using Machine Learning
+# 🎬 Movie Recommendation System using Collaborative Filtering (SVD)
 
 > A personalized movie recommendation system built using **Collaborative Filtering (SVD)** on the **MovieLens Latest Small Dataset**, capable of predicting user preferences and recommending unseen movies with high accuracy.
+
+---
+
+# 🚀 Live Demo
+
+Try the Movie Recommendation System here:
+
+🌐 https://movie-recommendation-system-ijeoma.streamlit.app/
 
 ---
 
@@ -66,6 +74,7 @@ Files used:
 - Matplotlib
 - Scikit-Surprise
 - Joblib
+- Streamlit
 - Jupyter Notebook
 - VS Code
 - Git
@@ -93,15 +102,18 @@ Movie-Recommendation-System/
 ├── outputs/
 │   └── top_10_movie_recommendations.csv
 │
-├── reports/
-│   └── Ijeoma_Ezulike_Movie_Recommendation_System_Report.pdf
-│
 ├── src/
+│   ├── preprocess.py
+│   ├── train.py
+│   ├── recommend.py
+│   ├── evaluate.py
+│   └── utils.py
 │
+├── app.py
 ├── config.py
-├── main.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
 └── LICENSE
 ```
 
@@ -192,6 +204,17 @@ The relatively low RMSE and MAE values indicate that the recommendation model pr
 
 The recommendation system successfully generated personalized movie recommendations for unseen movies.
 
+---
+
+# 🌍 Deployment
+
+The application has been deployed using **Streamlit Community Cloud** and is publicly accessible.
+
+Live Application:
+
+https://movie-recommendation-system-ijeoma.streamlit.app/
+---
+
 ### Sample Top Recommendations
 
 - The Shawshank Redemption (1994)
@@ -222,13 +245,14 @@ Estimated Rating: 5.00
 
 This project can be extended by implementing:
 
-- Content-Based Recommendation System
+- Precision@K Evaluation
+- Recall@K Evaluation
+- NDCG
+- MAP
 - Hybrid Recommendation System
-- Deep Learning Recommendation Models
-- Streamlit Web Application
-- FastAPI REST API
+- Compare SVD with KNNBasic and NMF
 - Docker Deployment
-- Cloud Deployment (Azure, AWS, Render)
+- Azure/AWS Deployment
 
 ---
 
@@ -244,6 +268,18 @@ This project can be extended by implementing:
 - Model Persistence
 - Python Programming
 - Git & GitHub
+
+---
+
+# ✨ Project Highlights
+
+- Modular production-ready project structure
+- Interactive Streamlit web application
+- Collaborative Filtering using SVD
+- Model persistence with Joblib
+- Personalized movie recommendations
+- GitHub version control
+- Live cloud deployment
 
 ---
 
